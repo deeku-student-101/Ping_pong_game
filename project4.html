@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pong — Classic</title>
+  <link rel="stylesheet" href="project4.css" />
+</head>
+<body>
+  <header>
+    <h1>Pong</h1>
+    <div class="controls">
+      <label for="aiRange">AI difficulty</label>
+      <input id="aiRange" type="range" min="0" max="1" step="0.05" value="0.5" />
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="scoreboard">
+      <div class="score player">0</div>
+      <div class="center-text">Press <kbd>W</kbd>/<kbd>S</kbd> or <kbd>↑</kbd>/<kbd>↓</kbd> to move</div>
+      <div class="score cpu">0</div>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="600"></canvas>
+    </div>
+  </main>
+
+  <footer>
+    <small>Touch: drag on left/right sides to move paddles. Click paddle/ball to serve.</small>
+  </footer>
+
+  <script src="project4.js"></script>
+</body>
+</html>
